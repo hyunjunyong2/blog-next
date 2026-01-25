@@ -7,9 +7,9 @@ export const metadata = {
 }
 
 const content: PostListItemProps = {
+  id: 1,
   title: '타이틀 테스트',
   excerpt: '테스트',
-  href: '/',
   date: '2026-01-24'
 }
 
@@ -17,7 +17,7 @@ export default function Home() {
   return <Content
     title={content.title}
     excerpt={content.excerpt}
-    href={content.href}
+    id={content.id}
     date={content.date}
   >테스트</Content>
 }

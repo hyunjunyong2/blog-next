@@ -6,8 +6,8 @@ import type { PostListItemProps } from "@/types/blog/index.type"
 export function Content({
   title,
   excerpt,
-  href,
   date,
+  id
 }: PostListItemProps) {
   return (
     <article className="py-6">
@@ -27,7 +27,7 @@ export function Content({
 
       <div className="mt-3">
         <Button asChild variant="link" className="px-0">
-          <Link href={href}>Read more →</Link>
+          <Link href={`blog/${id}`}>Read more →</Link>
         </Button>
       </div>
 
